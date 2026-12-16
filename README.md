@@ -32,3 +32,6 @@ Arama sözcükleri: Almanya turizm acenteleri Türkiye, Yachtcharter Türkei, Gu
 
 ## Sıradaki ülkeler
 Hedef pazar listesinin devamı (İngiltere, Rusya, Polonya, Hollanda, ABD, Fransa ...) aynı yöntemle eklenecek.
+
+## Güncelleme 16.12.2026
+ChatGPT araştırması ve birleşik liste: [chatgpt-devir-16-12/](chatgpt-devir-16-12/README.md) (358 birleşik kayıt, filtreli hedef liste, Türkiye merkezlilerin ayrı listesi, dışlama gerekçeleri). `data/firmalar-almanya.csv` değiştirilmedi.
