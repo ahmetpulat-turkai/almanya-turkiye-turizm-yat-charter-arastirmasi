@@ -1,0 +1,9 @@
+# Ajan 1 / Küme 1: Almanya tur operatörleri
+Özet: 50 satır TSV (EVET ana liste = bkz. sayı), her EVET için firmanın kendi Impressum/Kontakt sayfası ve Türkei ürün sayfası curl ile okundu. Doğrulama tek tür kaynak (firma sitesi) olduğu için hepsi "kısmen/TEK-KAYNAK"; bağımsız ikinci kaynak aranmadı.
+Hedef ≥40: ana liste sayısı 1.tsv'den sayılır; sayı zorlanmadı.
+diller: de (Almanca arama), tr yok (küme Almanya)
+atlanan diller ve nedeni: en/tr ayrı sorgusu yapılmadı (Alman operatörler için Almanca yeterli sayıldı)
+okunamayan/alternatifle okunan: SunExpress Holidays (Cloudflare 403), Fener Reisen (Impressum bulunamadı), Emmaus/Pilgerreisen/Dr. Augustin Türkei sayfaları 404, Passion Reisen/SKR/TOERN e-postası maskeli (SKR, TOERN telefonla alındı), ITT Ferien Pur ve Cetin Travel siteleri açılmadı, reisecompany.eu hata verdi, Jahn/Apollo/Dr. Tigges açılmadı.
+atlananlar: Türkiye merkezli incoming (Kampa, AlaTourqo, Get Istanbul Tours, Merke Tour referans HAYIR), yat charter şirketleri (diğer küme), tourradar/viator gibi portallar, Reisebüro-tipi küçük acenteler (Feri Tours, Iten/Güclü, Saylan: iletişim/Türkei kanıtı zayıf), FTI Touristik (domain fti.de FTI Consulting; operatör sitesi doğrulanamadı, 2024 iflas haberi doğrulanmadı), Grand Angle (Fransız/Belçika, e-posta maskeli).
+Notlar: ÖGER/Neckermann ANEX Tour GmbH markası; ITS/REWE/Meiers DERTOUR grubu; Coral Travel Deutschland aktif. Yat ilgisi: ASI (Sail Turkey gulet), STERN TOURS (Blaue Reise), REWE (Blaue Reise Türkische Riviera), IJO (Ägäis Segeltörn), traveljunkies (Mitsegeln), sailwithus, TOERN.de, For Family (Segeltörn). Aracın tek-denemelik regex e-posta çıkarımı: e-posta amacı (genel/iç) her zaman doğrulanmadı.
+Gulet odaklı Alman firma (guletcruises.de, guletyacht.de, gulet.net, blauereiseturkei.com, sailnstay): Impressum'da Almanya adresi bulunamadı, Türkiye'de görünüyor; eklenmedi.

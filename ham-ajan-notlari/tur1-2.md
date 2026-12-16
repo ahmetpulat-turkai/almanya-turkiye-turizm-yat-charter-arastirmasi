@@ -1,0 +1,6 @@
+# Küme 2 özeti (ajan 2)
+Ana liste (EVET): 40 platform; ayrıca 11 "referans" satırı (ana_liste=HAYIR). Hedef >=40 sağlandı; doğrulanan 15'i "doğrulandı" (Türkei sayfası + Impressum/Presse okundu), kalanı "kısmen" (nedeni TSV'de).
+diller: Almanca (de), İngilizce (site içi); Türkçe aranmadı.
+atlanan diller ve nedeni: tr (kriter Almanya pazarı; Türkçe site kapsam dışı), en ek sorgu yapılmadı (arama Almanca ağırlıklıydı, İngilizce uluslararası OTA'lar doğrudan ziyaret edildi).
+okunamayan/alternatifle okunan: Expedia.de (429), Hotels.com (429), Skyscanner (içerik boş), Tripadvisor.de/Opodo (Türkei sayfası okunamadı, Opodo ana sayfa T1), TravelAmigos (bağlantı yok), Vergleichsportal-JS (404), Papasailor (403), Boating24 (ana sayfa okunamadı), Lastminuteportal.com (Türkei yok), FTI (Impressum başka şirkete ait: FTI Consulting, elendi), HRS (yalnız kişisel Presse adresi, Türkei yok, elendi), TUERKEI.cc (Türkei sayfası okunamadı, elendi), Aldi Reisen (kaynak bulunamadı), Jahn Reisen/Schauinsland (ana sayfa zayıf; Jahn dahil, Schauinsland elendi).
+Notlar: e-postalar yalnız Impressum/Presse/Kontakt sayfasında görülen kurumsal adreslerdir; kişisel Presse adresleri kullanılmadı. Ham sayfalar ../ham/ içinde.

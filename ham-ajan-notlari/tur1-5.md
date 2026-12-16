@@ -1,0 +1,7 @@
+# Küme 5 özeti (ajan 5)
+Satır: 58 (ana_liste EVET 55, HAYIR 3: PALSTEK, Charterzentrum, CMT Stuttgart; Türkiye ilgisi okunmuş sayfada kanıtlanamadı). Hedef ≥40: sağlandı (55/40).
+diller: de (tüm aramalar Almanca; ara.py --dil de, Exa/yandex/yahoo motorları)
+atlanan diller ve nedeni: tr (küme Almanca hizmet; Türkiye-merkezli siteler yalnız Almanca sayfası varsa alındı); en (gerekmedi)
+okunamayan/alternatifle okunan: sailpoint.org Impressum/Kontakt 404 (adres doğrulanamadı); toernfinder.de, tubber.com, bootsprofis.tv, you-sail.de, frankonia-yachtcharter.de, yachtcharter-dagen.de, pitter-yachting.com, yachtingworld.de, bebluesailing.com, kollegensegeln.de, hanseboot.de, boat24.com, yachtall.com, insidersailing.net (ana sayfa açılmadı, eklenmedi); barakuda.org yalnız arşiv kopyası (ALTERNATİF, eklenmedi); itb.com Ausstellerliste dinamik (eklenmedi).
+atlananlar: omneia.de, ola-sportreisen.de, helmsail.de, katerblue.com (Türkiye ilgisi okunan sayfada yok / site Türkçe), tübinger-yachtclub.de (iletişim kişisel e-posta, kurumsal değil), getistanbultours.com (e-posta gizli), der-makler24.de, boote.de/boote-magazin.de/yacht.de (Türkiye ilgisi yok), segelreisen-hering.de (Türkiye ilgisi okunmadı), sailfun.de (iletişim bulunamadı), medsailholidays.com, deluxetargets.com (İsviçre, Türkiye yok), turkiye.de (alakasız).
+Not: "doğrulandı" = ana sayfa + Türkei sayfası/Impressum okundu (n>=3); n=2 "kısmen/TEK-KAYNAK". Boot/CMT/ITB katılımcı listeleri dinamik, satır satır çıkarılmadı. Türkiye'de kurulu, Almanca sayfalı firmalar ulke sütununda belirtildi.
